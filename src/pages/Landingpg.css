@@ -1,0 +1,19 @@
+#bg1{
+    background-image: url("https://s7d9.scene7.com/is/image/shrm/iStock-1329328971_cstu6m?ts=1739039807649&dpr=off&fmt=png-alpha&bfc=on");
+    height: 500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
+
+#bg2{
+    background-image: url("https://www.flexjobs.com/blog/wp-content/uploads/2023/02/13061142/30-of-the-Most-Common-Job-Interview-Questions-With-Example-Answers.jpg");
+    height: 500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}

@@ -1,0 +1,1 @@
+export const serverURL = "https://resumebuild-server-2nd-project.onrender.com"
